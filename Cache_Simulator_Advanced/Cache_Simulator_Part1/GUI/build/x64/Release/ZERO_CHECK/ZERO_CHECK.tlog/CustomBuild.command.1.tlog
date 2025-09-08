@@ -1,0 +1,10 @@
+^C:\PROJECTS\CACHE SIMULATOR ADVANCED\CACHE_SIMULATOR_ADVANCED\CACHE_SIMULATOR_PART1\GUI\BUILD\CMAKEFILES\87C940751D7492C6FAEDCD9A762D28CB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Cache Simulator Advanced/Cache_Simulator_Advanced/Cache_Simulator_Part1/GUI" "-BC:/Projects/Cache Simulator Advanced/Cache_Simulator_Advanced/Cache_Simulator_Part1/GUI/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Projects/Cache Simulator Advanced/Cache_Simulator_Advanced/Cache_Simulator_Part1/GUI/build/CacheSimulatorGUI.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,27 @@
+# Test Case 12: Mixed Workload Realistic Test
+# Simulates real program with array processing and random accesses
+# Expected: ~60-70% hit rate with mixed spatial/temporal locality
+
+# Array A processing (good spatial locality)
+R 0x10000
+R 0x10004
+R 0x10008
+R 0x1000C
+R 0x10010
+
+# Array B processing  
+R 0x20000
+R 0x20004
+R 0x20008
+
+# Random accesses (pointer chasing, poor locality)
+R 0x50000
+R 0x80000
+
+# Back to arrays (temporal locality)
+R 0x10014
+R 0x20010
+
+# Write results
+W 0x30000 0x12345678
+W 0x30004 0x87654321

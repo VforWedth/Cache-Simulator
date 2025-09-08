@@ -1,0 +1,105 @@
+# Memory Access Trace
+# Format: AccessType Address [Data]
+# AccessType: R (read) or W (write)
+# Address and Data in hexadecimal
+
+R 311c
+R 30b0
+R 3000
+R 31b8
+R 31e8
+R 3054
+R 30a0
+R 3164
+W 3080 930c557b
+R 30a4
+R 3128
+W 300c edb84d60
+W 31e8 a7567470
+R 318c
+W 30a8 57afc819
+R 3004
+R 31ac
+R 3090
+R 31d4
+W 31ac 8f70c6f7
+R 3090
+W 3170 b3d08422
+R 3084
+R 30a8
+R 31d8
+R 30f0
+R 31f0
+R 3184
+R 3164
+R 3054
+W 30fc a597d9b2
+R 3184
+R 31a4
+R 3048
+R 3000
+R 30f8
+R 3030
+R 3160
+R 313c
+R 3180
+R 30e8
+R 3188
+R 317c
+R 31f0
+R 3058
+W 30e4 d5de2efe
+R 3140
+R 30b4
+R 304c
+R 3030
+R 304c
+R 31a8
+W 3138 d6e413fe
+W 3040 c4069049
+R 3198
+R 3080
+R 3020
+R 30b0
+R 30f8
+R 31ac
+R 30c0
+R 30e4
+R 308c
+W 3064 5441783a
+R 30e4
+R 3114
+R 31c0
+R 3170
+R 30b0
+R 31e4
+W 3130 2e1c83b5
+R 301c
+R 3100
+R 3118
+R 30d8
+R 30d4
+R 3024
+R 3044
+R 31e4
+R 3054
+R 30d4
+W 30e4 6215945
+R 3174
+R 3128
+R 31ac
+R 3184
+R 31f4
+W 31d0 ec535d67
+R 30d4
+R 3068
+R 31e4
+R 31c8
+R 31f4
+W 3064 380898ca
+W 31a0 ad94f1e5
+R 30e4
+R 3070
+R 3198
+R 3140
+R 31d0

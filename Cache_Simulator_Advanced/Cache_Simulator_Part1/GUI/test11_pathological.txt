@@ -1,0 +1,22 @@
+# Test Case 11: Worst-Case Pathological Access Pattern
+# All addresses map to the same cache line (maximum thrashing)
+# For 1024-byte cache, 64-byte lines = 16 lines
+# All addresses % (16*64) have same remainder
+# Expected: 17 accesses, 0 hits, 17 misses, 0% hit rate
+R 0x1000
+R 0x1400
+R 0x1800
+R 0x1C00
+R 0x2000
+R 0x2400
+R 0x2800
+R 0x2C00
+R 0x3000
+R 0x3400
+R 0x3800
+R 0x3C00
+R 0x4000
+R 0x4400
+R 0x4800
+R 0x4C00
+R 0x5000

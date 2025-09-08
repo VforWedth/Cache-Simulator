@@ -1,0 +1,9 @@
+# Write-back policy test trace
+# Use with small direct-mapped cache to force evictions
+# Cache config: 1024 bytes, 64-byte lines = 16 lines
+# Addresses 0x0000 and 0x4000 map to same cache line (conflict)
+
+W 0x0000 0x11111111  # Miss, load line, mark dirty
+W 0x0004 0x22222222  # Hit, keep dirty
+R 0x4000             # Miss, evicts dirty line 0x0000 (writeback!)
+# Expected writebacks: 1

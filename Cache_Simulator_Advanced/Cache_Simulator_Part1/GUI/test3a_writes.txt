@@ -1,0 +1,6 @@
+# Test Case 3A: Write-Through Policy Test  
+# Expected: 3 accesses, 2 hits, 1 miss, 3 memory accesses
+# Write-through: every write goes to memory immediately
+W 0x3000 0x12345678
+R 0x3000
+W 0x3004 0xABCDEF00

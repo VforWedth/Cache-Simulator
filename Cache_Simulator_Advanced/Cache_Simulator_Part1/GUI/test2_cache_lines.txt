@@ -1,0 +1,9 @@
+# Test Case 2: Understanding Cache Lines
+# Expected: 6 accesses, 4 hits, 2 misses, 66.67% hit rate
+# Shows how cache line brings in multiple addresses
+R 0x2000
+R 0x2001
+R 0x2002
+R 0x2003
+R 0x203F
+R 0x2040

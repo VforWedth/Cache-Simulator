@@ -1,0 +1,105 @@
+# Memory Access Trace
+# Format: AccessType Address [Data]
+# AccessType: R (read) or W (write)
+# Address and Data in hexadecimal
+
+R 8fc8
+R 5928
+R 190
+R df3c
+R f580
+R 2b68
+R 5120
+R b388
+W 4158 930c557b
+R 5470
+W 956c 7edcabe
+R 2c04
+W f74c a7567470
+R c780
+W 5604 57afc819
+R 38c
+R d768
+R 486c
+R eb90
+W d918 8f70c6f7
+R 4974
+W bac0 b3d08422
+R 4318
+W 567c ef267f9f
+R df3c
+R b7a8
+R e2a8
+R 5618
+W abe0 9b039988
+W 7f70 a597d9b2
+R c4a8
+R d3a8
+R 2514
+R 9c
+R 7e6c
+R 18d4
+R b13c
+R a000
+R c140
+R 7634
+R c704
+R c064
+R f9e8
+R 2d8c
+W 7314 d5de2efe
+R a220
+R 5b08
+R 2750
+R 1910
+R 2720
+R d67c
+W 9e84 d6e413fe
+W 2100 c4069049
+R cd7c
+W 41e8 10f09f11
+R e340
+R 56e0
+R d68c
+R ec98
+R cc48
+W 5118 7fe5f5aa
+W 3298 5441783a
+R 7448
+W 8bf0 e1b43dda
+R 76ac
+R 5688
+R fc20
+R c54c
+W 2164 e15844f
+R 598c
+R c2cc
+R 838c
+R da44
+W 5c14 c3af2c15
+W 224c f4d3d475
+W 75c8 384c86e0
+R 6b34
+W 7408 6215945
+R bc18
+R 95d4
+R d74c
+R c468
+R fd54
+W e9f8 ec535d67
+R 6b44
+R 3464
+R f46c
+R e5ec
+R fd00
+W 3270 380898ca
+W d198 ad94f1e5
+R 7488
+R 39e4
+R ce8c
+R a2bc
+R e9d8
+R cfb0
+R 18b0
+R e20
+W 5f5c 9e80ce2a

@@ -1,0 +1,5 @@
+# Test Case 1: Your First Cache Test
+# Expected: 3 accesses, 1 hit, 2 misses, 33.33% hit rate
+R 0x1000
+R 0x1000
+R 0x1040

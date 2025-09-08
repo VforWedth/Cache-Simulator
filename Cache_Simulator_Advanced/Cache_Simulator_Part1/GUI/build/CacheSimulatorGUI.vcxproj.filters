@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\CacheSimulatorGUI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\AdvancedCache.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\CacheConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\CacheStatistics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\CacheSimulator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\TraceProcessor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\ReplacementPolicies.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\Source_files\MainMemory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\imgui_demo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\imgui_draw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\imgui_tables.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\imgui_widgets.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\backends\imgui_impl_glfw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\imgui\backends\imgui_impl_opengl3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\implot\implot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\deps\implot\implot_items.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\CacheSimulatorGUI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{79642A99-6B5A-384B-A5F3-6AD814D4CC10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{19DE21B4-08A6-32F5-896C-1559AB385538}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

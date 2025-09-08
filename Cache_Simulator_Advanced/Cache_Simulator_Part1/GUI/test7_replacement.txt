@@ -1,0 +1,9 @@
+# Test Case 7: Replacement Policy Test
+# For 128-byte cache, 32-byte lines, 2-way = 2 sets x 2 ways
+# All addresses map to Set 0, testing replacement policy
+# Expected varies by policy (LRU, FIFO, Random)
+R 0x1000
+R 0x1020
+R 0x1080
+R 0x10A0
+R 0x1000

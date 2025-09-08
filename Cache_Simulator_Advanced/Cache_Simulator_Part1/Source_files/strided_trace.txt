@@ -1,0 +1,55 @@
+# Memory Access Trace
+# Format: AccessType Address [Data]
+# AccessType: R (read) or W (write)
+# Address and Data in hexadecimal
+
+R 2000
+R 2100
+R 2200
+R 2300
+R 2400
+R 2500
+R 2600
+R 2700
+R 2800
+R 2900
+R 2a00
+R 2b00
+R 2c00
+R 2d00
+R 2e00
+R 2f00
+R 3000
+R 3100
+R 3200
+R 3300
+R 3400
+R 3500
+R 3600
+R 3700
+R 3800
+R 3900
+R 3a00
+R 3b00
+R 3c00
+R 3d00
+R 3e00
+R 3f00
+R 4000
+R 4100
+R 4200
+R 4300
+R 4400
+R 4500
+R 4600
+R 4700
+R 4800
+R 4900
+R 4a00
+R 4b00
+R 4c00
+R 4d00
+R 4e00
+R 4f00
+R 5000
+R 5100

@@ -1,0 +1,8 @@
+# Test Case 15: Step-by-Step Learning Mode
+# Use with Step Mode enabled to trace each operation
+# For 256-byte cache, 64-byte lines, direct mapped
+# Manual analysis provided in test case document
+R 0x1000
+W 0x1040 0x12345678
+R 0x1000
+R 0x2000

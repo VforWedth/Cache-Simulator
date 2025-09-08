@@ -1,0 +1,10 @@
+# Mixed read/write test trace
+# Expected results for default 16KB cache, 64-byte lines:
+# - Total: 5 accesses
+# - Hits: 3, Misses: 2  
+# - Hit Rate: 60%, Miss Rate: 40%
+R 0x1000  # Miss - load cache line
+R 0x1000  # Hit - same address
+W 0x1004 0x12345678  # Hit - same cache line
+R 0x2000  # Miss - different cache line
+W 0x2004 0xABCDEF00  # Hit - same cache line as previous

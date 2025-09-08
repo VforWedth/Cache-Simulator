@@ -1,0 +1,8 @@
+# Test Case 9: Write-Back Policy Writeback Analysis
+# For 128-byte cache, 32-byte lines, direct mapped = 4 lines
+# Tests when writebacks occur (dirty line eviction)
+# Expected: 4 accesses, 1 hit, 3 misses, 1 writeback
+W 0x1000 0x11111111
+W 0x1004 0x22222222  
+R 0x1080
+W 0x1100 0x33333333

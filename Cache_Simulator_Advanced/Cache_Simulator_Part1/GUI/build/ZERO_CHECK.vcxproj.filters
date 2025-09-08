@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\Cache Simulator Advanced\Cache_Simulator_Advanced\Cache_Simulator_Part1\GUI\build\CMakeFiles\87c940751d7492c6faedcd9a762d28cb\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4190A7E5-FF86-3733-AE6F-2F21B383A53E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,17 @@
+# Pattern test for AMAT calculation validation
+# This trace creates predictable hit/miss patterns
+
+# Phase 1: Cold start (all misses)
+R 0x1000  # Miss
+R 0x2000  # Miss  
+R 0x3000  # Miss
+R 0x4000  # Miss
+
+# Phase 2: Repeat access (all hits)
+R 0x1000  # Hit
+R 0x2000  # Hit
+R 0x3000  # Hit  
+R 0x4000  # Hit
+
+# Expected overall: 50% hit rate
+# AMAT = 0.5 * 1 + 0.5 * 100 = 50.5 cycles (assuming 1 cycle hit, 100 cycle miss)

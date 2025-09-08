@@ -1,0 +1,3 @@
+# Simple test trace for basic validation
+# Expected: 1 read miss, 1 memory access
+R 0x1000
