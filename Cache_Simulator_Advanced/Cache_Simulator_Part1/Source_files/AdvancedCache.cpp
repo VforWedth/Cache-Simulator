@@ -380,3 +380,27 @@ void AdvancedCache::printCacheState() const {
     }
     std::cout << "==================\n";
 }
+
+const CacheSet& AdvancedCache::getSet(uint32_t setIndex) const {
+    if (setIndex >= config.numSets) {
+        throw std::out_of_range("Set index out of range");
+    }
+    return sets[setIndex];
+}
+
+const AdvancedCacheLine& AdvancedCache::getCacheLine(uint32_t setIndex, uint32_t wayIndex) const {
+    if (setIndex >= config.numSets) {
+        throw std::out_of_range("Set index out of range");
+    }
+    if (wayIndex >= config.associativity) {
+        throw std::out_of_range("Way index out of range");
+    }
+    return sets[setIndex].getLine(wayIndex);
+}
+
+bool AdvancedCache::isValidCacheLine(uint32_t setIndex, uint32_t wayIndex) const {
+    if (setIndex >= config.numSets || wayIndex >= config.associativity) {
+        return false;
+    }
+    return sets[setIndex].getLine(wayIndex).valid;
+}

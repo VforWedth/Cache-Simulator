@@ -38,8 +38,8 @@ void CacheConfiguration::validateConfiguration() {
     if (lineSize < 4 || lineSize > 1024) {
         throw std::invalid_argument("Line size must be between 4 and 1024 bytes");
     }
-    if (associativity > 64) {
-        throw std::invalid_argument("Associativity too high (max 64-way)");
+    if (associativity > 512) {
+        throw std::invalid_argument("Associativity too high (max 512-way)");
     }
     
     // Check if cache size is divisible by line size

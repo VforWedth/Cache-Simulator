@@ -52,6 +52,7 @@ public:
     // Getter methods
     const CacheStatistics& getStatistics() const;
     const CacheConfiguration& getConfiguration() const;
+    AdvancedCache* getCache() const { return cache.get(); }
 };
 
 #endif

@@ -154,7 +154,7 @@ void CacheSimulatorGUI::renderConfigurationWindow() {
         
         // Associativity (only for set-associative)
         if (state.mappingType == 1) {
-            ImGui::SliderInt("Associativity", &state.associativity, 1, 16);
+            ImGui::SliderInt("Associativity", &state.associativity, 1, 64);
             showHelpMarker("Number of ways in set-associative cache");
         }
         
@@ -287,6 +287,14 @@ void CacheSimulatorGUI::renderCacheVisualization() {
         ImGui::Text("Cache: %u sets × %u ways × %u bytes", 
                    config.numSets, config.associativity, config.lineSize);
         
+        // Legend
+        ImGui::Separator();
+        ImGui::Text("Legend:");
+        ImGui::SameLine(); ImGui::TextColored(ImVec4(0.6f, 1.0f, 0.6f, 1.0f), "Clean"); 
+        ImGui::SameLine(); ImGui::TextColored(ImVec4(1.0f, 0.6f, 0.6f, 1.0f), "Dirty [D]");
+        ImGui::SameLine(); ImGui::TextColored(ImVec4(0.5f, 0.5f, 0.5f, 1.0f), "Empty");
+        ImGui::Separator();
+        
         // Cache state table
         if (ImGui::BeginTable("CacheState", config.associativity + 1, 
                              ImGuiTableFlags_Borders | ImGuiTableFlags_RowBg)) {
@@ -305,8 +313,28 @@ void CacheSimulatorGUI::renderCacheVisualization() {
                 
                 for (uint32_t way = 0; way < config.associativity; way++) {
                     ImGui::TableNextColumn();
-                    // This would need access to cache internals
-                    ImGui::Text("Empty");
+                    
+                    try {
+                        if (simulator->getCache()->isValidCacheLine(set, way)) {
+                            const auto& cacheLine = simulator->getCache()->getCacheLine(set, way);
+                            
+                            // Color coding for valid/dirty lines
+                            if (cacheLine.dirty) {
+                                ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.6f, 0.6f, 1.0f)); // Red for dirty
+                            } else {
+                                ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(0.6f, 1.0f, 0.6f, 1.0f)); // Green for clean
+                            }
+                            
+                            ImGui::Text("Tag:0x%X%s", cacheLine.tag, cacheLine.dirty ? " [D]" : "");
+                            ImGui::PopStyleColor();
+                        } else {
+                            ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(0.5f, 0.5f, 0.5f, 1.0f)); // Gray for empty
+                            ImGui::Text("Empty");
+                            ImGui::PopStyleColor();
+                        }
+                    } catch (const std::exception& e) {
+                        ImGui::Text("Error");
+                    }
                 }
             }
             

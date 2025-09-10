@@ -86,6 +86,11 @@ public:
     CacheStatistics& getStatistics() { return stats; }
     const CacheConfiguration& getConfiguration() const { return config; }
     
+    // Cache visualization access methods
+    const CacheSet& getSet(uint32_t setIndex) const;
+    const AdvancedCacheLine& getCacheLine(uint32_t setIndex, uint32_t wayIndex) const;
+    bool isValidCacheLine(uint32_t setIndex, uint32_t wayIndex) const;
+    
     void reset();
     void printCacheState() const;
 };

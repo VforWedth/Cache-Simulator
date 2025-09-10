@@ -1,0 +1,37 @@
+# Test trace for direct-mapped cache (8KB, 32B line)
+# Format: R/W address [data_for_writes]
+R 0x1000
+R 0x1004
+W 0x1008 0xDEADBEEF
+R 0x1010
+R 0x101F
+
+# Access an address that maps to same cache index as 0x1000 (0x1000 + 0x2000 = 0x3000)
+R 0x3000
+R 0x3004
+W 0x3008 0xCAFEBABE
+
+# Now go back to 0x1000 (should be a miss because 0x3000 replaced it)
+R 0x1000
+
+# Access next block after 0x1000 (0x1020) -> new block, miss then subsequent hits
+R 0x1020
+W 0x1024 0xA5A5A5A5
+R 0x1028
+
+# Another different index
+R 0x5000
+W 0x1004 0x11112222   # writes to 0x1004 (maps to same index as 0x1000 / 0x3000)
+R 0x3000             # should be hit if 0x3000's block still present
+
+# Cause multiple evictions along same index chain:
+R 0x7000             # maps to same index as 0x1000/0x3000/0x5000 -> will evict current
+R 0x1008             # likely miss now (evicted)
+R 0x5000             # check if 0x5000 block was evicted or still present
+W 0x5004 0x0BADF00D
+
+# More accesses to exercise different indices and boundaries
+R 0x9000             # also maps to same index family (0x1000 + multiples of 0x2000)
+R 0x1000             # check again (likely miss)
+R 0x1FFC             # near-block boundary read (0x1FF0..0x200F boundary)
+R 0x1FF0
